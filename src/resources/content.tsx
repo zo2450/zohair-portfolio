@@ -576,7 +576,7 @@ const work: Work = {
       tags: ["Next.js", "TypeScript", "Once UI"],
       links: {
         code: "https://github.com/zo2450/zohair-portfolio",
-        live: "https://zohair-portfolio-eta.vercel.app",
+        live: "https://www.zohairsyed.com",
       },
     },
     {

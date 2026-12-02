@@ -14,7 +14,7 @@ import {
 import { home, person, social } from "./content";
 
 // Production domain (used for SEO, canonical URLs and schema). Update if a custom domain is added.
-const baseURL: string = "https://zohair-portfolio-eta.vercel.app";
+const baseURL: string = "https://www.zohairsyed.com";
 
 const routes: RoutesConfig = {
   "/": true,
