@@ -169,12 +169,13 @@ const about: About = {
             presentation.
           </>,
           <>
-            Independently built 4 AI agents for chatbot assistance, AI news ingestion, GitHub PR
-            automation, and presentation analytics via the Microsoft Graph API.
+            Independently built 4 AI agents to help AIG product managers draft PRDs and streamline
+            team communication, with 100+ runs across chatbot assistance, AI news ingestion, GitHub
+            PR automation, and presentation analytics via the Microsoft Graph API.
           </>,
           <>
-            Extended an agentic document review tool for paper ingestion, adversarial review,
-            rubric-based analysis, and automated response drafting.
+            Extended an agentic document review tool for PRDs, adding document ingestion,
+            adversarial review, rubric-based analysis, and automated response drafting.
           </>,
         ],
         images: [],
@@ -208,16 +209,17 @@ const about: About = {
         logoText: "IBM",
         logoColor: "#0f62fe",
         caseStudy: "ibm-pro-bono-ai-agent",
-        headline: "Shipped a charity's inbox agent, and won first place for the AI plan",
+        headline: "Shipped a wildlife charity's inbox agent, and won first place for the AI plan",
         tags: ["Copilot", "Usability testing", "AI strategy"],
         achievements: [
           <>
-            Ran usability testing and built a Copilot-powered AI agent that answers emails, drafts
-            replies, and streamlines inbox management for a charity's staff.
+            Ran usability testing with a wildlife charity's staff and built a Copilot-powered AI
+            agent that triages emails and drafts replies, streamlining their inbox management.
           </>,
           <>
             Designed a strategic AI implementation plan covering grant writing, proposal drafting,
-            blog content, and workflow optimization, which won first place.
+            blog content creation, and workflow optimization, receiving first place in an internal IBM
+            competition.
           </>,
         ],
         images: [],
@@ -616,7 +618,7 @@ const aboutExtras: AboutExtras = {
       highlight: "people",
       caseStudy: { slug: "ibm-pro-bono-ai-agent", label: "IBM pro bono case study" },
       description:
-        "Before building the IBM inbox agent, I ran usability tests with the charity's staff to see how they actually worked.",
+        "Before building the IBM inbox agent, I ran usability tests with the wildlife charity's staff to see how they actually worked.",
     },
     {
       title: "Automate the boring parts",
@@ -644,7 +646,7 @@ const aboutExtras: AboutExtras = {
   wins: [
     {
       title: "First place for an AI implementation plan",
-      detail: "IBM pro bono consulting, built for a charity",
+      detail: "Internal IBM competition, built for a wildlife charity",
       date: "2025",
     },
     {
