@@ -28,12 +28,15 @@ interface Props {
   className?: string;
   /** Shown instead of the live embed when the project isn't deployed yet. */
   fallback: React.ReactNode;
+  /** Optional short explainer shown above the embed. */
+  intro?: React.ReactNode;
 }
 
 /** A mini project in an iframe, with links to the full version and the source. */
-export function ProjectEmbed({ project, title, className, fallback }: Props) {
+export function ProjectEmbed({ project, title, className, fallback, intro }: Props) {
   return (
     <section className={`${styles.card} ${styles.embedCard} ${className ?? ""}`} aria-label={project.name}>
+      {intro && project.url && <div className={styles.embedIntro}>{intro}</div>}
       {project.url ? (
         <iframe
           src={`${project.url}${project.path}`}

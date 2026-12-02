@@ -84,6 +84,16 @@ export function AboutPage() {
           project={miniProjects.inbox}
           title="Inbox agent demo: watch an agent triage a shared inbox"
           className={styles.inbox}
+          intro={
+            <>
+              <h2 className={styles.cardTitle}>An AI agent that sorts a nonprofit's shared inbox.</h2>
+              <p className={styles.caption}>
+                It searches the FAQ, labels each email Urgent, Answered or For a person, and drafts
+                replies for a person to approve. A mini version of the agent I built for a wildlife
+                charity at IBM. Open any email to see its reasoning.
+              </p>
+            </>
+          }
           fallback={<p className={styles.caption}>An agent that triages a food bank's shared inbox: labels, FAQ lookups and draft replies.</p>}
         />
 
