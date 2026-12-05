@@ -17,19 +17,23 @@ export function ProjectCard({
   span,
   casePath,
   headingLevel = "h2",
+  bare = false,
 }: {
   project: Project;
   span: number;
   casePath: string;
   headingLevel?: "h2" | "h3";
+  /** Leave out the grid cell wrapper (the carousel supplies its own) */
+  bare?: boolean;
 }) {
   const { ref, onPointerMove, onPointerLeave } = useTilt<HTMLElement>();
   const Heading = headingLevel;
   const { links } = project;
+  // A design project with a case study: the card opens the case study and the Figma logo opens Figma.
+  const caseHref = project.kind === "figma" && links.caseStudy ? `${casePath}/${links.caseStudy}` : null;
   const primary = links.code ?? links.figma;
 
-  return (
-    <div className={bento.cell} style={{ gridColumn: `span ${span}` }}>
+  const card = (
       <article
         ref={ref}
         className={`${bento.card} ${styles.card} ${span > 1 ? bento.wide : ""}`}
@@ -37,7 +41,9 @@ export function ProjectCard({
         onPointerMove={onPointerMove}
         onPointerLeave={onPointerLeave}
       >
-        {primary && (
+        {caseHref ? (
+          <Link href={caseHref} className={styles.cover} aria-label={`${project.name}: read the case study`} />
+        ) : primary && (
           <a
             href={primary}
             target="_blank"
@@ -76,9 +82,9 @@ export function ProjectCard({
             </p>
             <p className={bento.detail}>{project.role}</p>
             <p className={bento.tools}>{project.tags.join(", ")}</p>
-            {(links.caseStudy || links.live) && (
+            {((links.caseStudy && !caseHref) || links.live) && (
               <div className={styles.extraLinks}>
-                {links.caseStudy && (
+                {links.caseStudy && !caseHref && (
                   <Link href={`${casePath}/${links.caseStudy}`} className={styles.extraLink}>
                     Case study
                     <Icon name="arrowRight" size="xs" />
@@ -93,13 +99,30 @@ export function ProjectCard({
               </div>
             )}
           </div>
-          {primary && (
+          {caseHref && links.figma ? (
+            <a
+              href={links.figma}
+              target="_blank"
+              rel="noreferrer"
+              className={`${bento.arrow} ${styles.iconLink}`}
+              aria-label={`${project.name}: open in Figma`}
+              title="Open in Figma"
+            >
+              <Icon name="figma" size="m" />
+            </a>
+          ) : primary && (
             <span className={bento.arrow} aria-hidden="true">
               <Icon name={links.code ? "github" : "figma"} size="m" />
             </span>
           )}
         </div>
       </article>
+  );
+
+  if (bare) return card;
+  return (
+    <div className={bento.cell} style={{ gridColumn: `span ${span}` }}>
+      {card}
     </div>
   );
 }

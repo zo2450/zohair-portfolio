@@ -16,6 +16,8 @@ import {
   HiOutlineClipboardDocument,
   HiCheck,
   HiChevronDown,
+  HiChevronLeft,
+  HiChevronRight,
 } from "react-icons/hi2";
 
 import {
@@ -95,6 +97,8 @@ export const iconLibrary = {
   copy: HiOutlineClipboardDocument,
   check: HiCheck,
   chevronDown: HiChevronDown,
+  chevronLeft: HiChevronLeft,
+  chevronRight: HiChevronRight,
   robot: LuBot,
   amd: SiAmd,
   film: LuClapperboard,

@@ -592,6 +592,20 @@ const work: Work = {
       tags: ["Figma", "UX/UI", "Responsive design"],
       links: { figma: "https://www.figma.com/design/doJ6EnXVNnWpFB1oIWpogL/USCB?node-id=2-300" },
     },
+    {
+      name: "Portfolio redesign",
+      headline: "Designed and built a new portfolio for a security researcher",
+      source: "Figma",
+      kind: "figma",
+      summary:
+        "A new look for a friend's Astro site: a minimal HUD style, a Three.js orbit hero and a reworked home page story. The full design lives in Figma as editable layers.",
+      role: "Designed and built the redesign for Hashir Asad, 2026.",
+      tags: ["Figma", "Astro", "Three.js"],
+      links: {
+        figma: "https://www.figma.com/design/kI1Gpk8yUInVwSoZdRpzcs?node-id=13-2",
+        caseStudy: "portfolio-redesign",
+      },
+    },
   ],
 };
 

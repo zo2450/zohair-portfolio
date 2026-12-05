@@ -1,0 +1,97 @@
+$accent: #c4b5fd;
+
+.figure {
+  margin: var(--static-space-24) 0;
+  width: 100%;
+}
+
+.frame {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid var(--neutral-alpha-weak);
+  background: #0c0b12;
+  user-select: none;
+  touch-action: pan-y;
+
+  &:focus-within {
+    outline: 2px solid $accent;
+    outline-offset: 4px;
+  }
+}
+
+.image {
+  object-fit: cover;
+  object-position: top;
+}
+
+// The before image covers the left side, up to the handle.
+.before {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 calc(100% - var(--pos)) 0 0);
+}
+
+.handle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--pos);
+  width: 2px;
+  transform: translateX(-1px);
+  background: #fff;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / 0.35);
+  pointer-events: none;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 36px;
+    height: 36px;
+    transform: translate(-50%, -50%);
+    border-radius: 999px;
+    border: 2px solid #fff;
+    background: rgb(12 11 18 / 0.85);
+  }
+}
+
+.tag {
+  position: absolute;
+  top: var(--static-space-12);
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #fff;
+  background: rgb(12 11 18 / 0.75);
+  border: 1px solid var(--neutral-alpha-medium);
+  pointer-events: none;
+}
+
+.tagBefore {
+  left: var(--static-space-12);
+}
+
+.tagAfter {
+  right: var(--static-space-12);
+}
+
+// Invisible, full-size slider: clicking or dragging anywhere moves the split.
+.range {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+}
+
+.caption {
+  margin-top: var(--static-space-8);
+  font-size: 0.875rem;
+  color: var(--neutral-on-background-weak);
+}

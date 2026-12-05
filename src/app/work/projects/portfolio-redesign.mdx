@@ -1,0 +1,62 @@
+---
+title: "A portfolio redesign for a security researcher"
+headline: "Designed and built a new portfolio for a security researcher"
+publishedAt: "2026-12-04"
+summary: "A friend's portfolio looked fun but hid what he does. I gave it one clear message, a calmer look and a Three.js hero, then laid the result out in Figma."
+role: "Designer and developer, for Hashir Asad"
+timeframe: "Dec 2026"
+tools:
+  - "Astro"
+  - "Three.js"
+  - "Figma"
+  - "CSS"
+figma: "https://www.figma.com/design/kI1Gpk8yUInVwSoZdRpzcs?node-id=13-2"
+outcomes:
+  - "6 pages redesigned"
+  - "A new home page story"
+  - "Full design in Figma"
+images: []
+team: []
+---
+
+## The problem
+
+Hashir Asad works in identity and access security. His portfolio had personality: a retro TV with a planet on screen, a bold display font, warm gradients and numbered "chapters". But a recruiter skimming it couldn't tell in a few seconds what he does or what he wants next. The hero said "security researcher" in small type, and the main message was split across identity, privileged access and detection.
+
+<BeforeAfter before="/images/projects/portfolio-redesign/home-before.webp" after="/images/projects/portfolio-redesign/home-after.webp" alt="Home page" caption="Home page. Drag to compare." />
+
+## How I approached it
+
+**One message first.** We put identity and access, and identity governance in particular, first. Privileged access management came out of the copy, so the page makes one claim instead of three. The headline became "I make access provable.", backed by the CIBC work directly underneath it.
+
+**A calmer look, with a security accent.** I chose a direction I called "Minimal + HUD": Geist and Geist Mono instead of the display font, one blue accent, thin hairline borders and small monospaced labels that read like a heads-up display. It still feels technical, but it gets out of the way of the content.
+
+**A hero that explains, not decorates.** The retro TV became a small Three.js scene: an orbital system where each orbit is one of his areas (identity and access, threat detection, post-quantum crypto and community). It shows his range at a glance and rewards a second look.
+
+**The home page as a story.** I reordered the home page so it reads top to bottom: what he does, the numbers behind it, how he got here, what he's built, his experience, the questions he researched, his writeups, his community work, and a clear way to reach him.
+
+<BeforeAfter before="/images/projects/portfolio-redesign/about-before.webp" after="/images/projects/portfolio-redesign/about-after.webp" alt="About page" caption="About page. The mascot became a 3D rocket you can click." />
+
+## Working within the constraints
+
+His site is built with **Astro** and deliberately ships almost no JavaScript. Its Content Security Policy only allows scripts from his own domain, which blocks the inline scripts that React components need. So instead of dropping in ready-made animated components, I rebuilt the effects I wanted as plain CSS and small vanilla scripts inside Astro components. Three.js is used only where it earns its place: the hero and the About page rocket.
+
+I also kept his voice. I rewrote the copy as suggestions for him to approve, kept unfinished work clearly marked as in progress, and moved personal posts and side projects lower so his security work leads.
+
+<BeforeAfter before="/images/projects/portfolio-redesign/projects-before.webp" after="/images/projects/portfolio-redesign/projects-after.webp" alt="Projects page" caption="Projects page: same content, calmer cards." />
+
+## The design in Figma
+
+To hand the design over, I laid all six pages out in Figma as editable layers: Home, About, Projects, Writeups, Research and Certifications. Every text layer uses the real fonts, so the file works as a reference for future changes, not just a picture.
+
+[Open the Figma file](https://www.figma.com/design/kI1Gpk8yUInVwSoZdRpzcs?node-id=13-2)
+
+## What changed
+
+Hashir approved the redesign. His site now says what he does in the first few seconds, and he has the full design in Figma to build on.
+
+<Testimonial name="Hashir Asad" title="security researcher">
+"I was honestly amazed. It still feels like me, but now anyone landing on my site knows what I do straight away. I'm really happy with how it turned out."
+</Testimonial>
+
+[See the full design in Figma](https://www.figma.com/design/kI1Gpk8yUInVwSoZdRpzcs?node-id=13-2)

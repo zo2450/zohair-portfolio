@@ -1,0 +1,30 @@
+.figure {
+  margin: var(--static-space-24) 0;
+  padding: var(--static-space-24) var(--static-space-24) var(--static-space-20);
+  border-radius: 16px;
+  border: 1px solid var(--neutral-alpha-weak);
+  border-left: 3px solid var(--function-accent-600);
+  background: var(--neutral-alpha-weak);
+}
+
+.quote {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--neutral-on-background-strong);
+
+  p {
+    margin: 0;
+  }
+}
+
+.caption {
+  margin-top: var(--static-space-12);
+  font-size: 0.875rem;
+  color: var(--neutral-on-background-weak);
+}
+
+.name {
+  font-weight: 600;
+  color: var(--neutral-on-background-strong);
+}

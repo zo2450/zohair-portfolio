@@ -19,6 +19,8 @@ type Metadata = {
   tag?: string;
   team: Team[];
   link?: string;
+  /** Figma file for the design, shown as "Design" in the summary card */
+  figma?: string;
   /** The result, written as a sentence; used as the project's headline in lists */
   headline?: string;
   /** Case study summary card fields */
@@ -57,6 +59,7 @@ function readMDXFile(filePath: string) {
     tag: data.tag || [],
     team: data.team || [],
     link: data.link || "",
+    figma: data.figma || "",
     headline: data.headline || "",
     role: data.role || "",
     timeframe: data.timeframe || "",

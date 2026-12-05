@@ -1,0 +1,88 @@
+@use "../breakpoints.scss" as breakpoints;
+
+$accent: #c4b5fd;
+
+.cell {
+  position: relative;
+}
+
+// All slides share one grid area: the cell takes the tallest slide's height.
+.track {
+  display: grid;
+  height: 100%;
+}
+
+.slide {
+  grid-area: 1 / 1;
+  min-width: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.35s ease,
+    visibility 0s linear 0.35s;
+
+  &[data-active] {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.35s ease;
+  }
+
+  // Keep the headline clear of the controls in the top-right corner.
+  h2,
+  h3 {
+    padding-right: 112px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none !important;
+  }
+}
+
+.controls {
+  position: absolute;
+  top: var(--static-space-20);
+  right: var(--static-space-20);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 999px;
+  border: 1px solid var(--neutral-alpha-weak);
+  background: #0c0b12;
+
+  @media (max-width: breakpoints.$s) {
+    top: var(--static-space-12);
+    right: var(--static-space-12);
+  }
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: $accent;
+  cursor: pointer;
+
+  &:hover {
+    background: var(--neutral-alpha-weak);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $accent;
+    outline-offset: 2px;
+  }
+}
+
+.count {
+  min-width: 2.5em;
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  color: var(--neutral-on-background-weak);
+}

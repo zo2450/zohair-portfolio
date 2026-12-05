@@ -146,6 +146,17 @@ export default async function Project({
                 </dd>
               </div>
             )}
+            {post.metadata.figma && (
+              <div>
+                <dt>Design</dt>
+                <dd>
+                  <a href={post.metadata.figma} target="_blank" rel="noreferrer" className={styles.factLink}>
+                    <Icon name="figma" size="s" />
+                    Open in Figma
+                  </a>
+                </dd>
+              </div>
+            )}
             {post.metadata.outcomes && post.metadata.outcomes.length > 0 && (
               <div className={styles.results}>
                 <dt>Results</dt>

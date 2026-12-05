@@ -28,6 +28,8 @@ import {
   Line,
 } from "@once-ui-system/core";
 import { CodeBlock } from "@once-ui-system/core/code";
+import { BeforeAfter } from "@/components/work/BeforeAfter";
+import { Testimonial } from "@/components/work/Testimonial";
 
 type CustomLinkProps = React.AnchorHTMLAttributes<HTMLAnchorElement> & {
   href: string;
@@ -198,6 +200,8 @@ function Draft({ children }: { children: ReactNode }) {
 
 const components = {
   Draft: Draft as any,
+  BeforeAfter,
+  Testimonial,
   p: createParagraph as any,
   h1: createHeading("h1") as any,
   h2: createHeading("h2") as any,
